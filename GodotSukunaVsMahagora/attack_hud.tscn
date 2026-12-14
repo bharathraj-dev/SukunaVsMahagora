@@ -1,0 +1,63 @@
+[gd_scene load_steps=1 format=3]
+
+[ext_resource type="Script" path="res://game_manager.gd" id="1"]
+
+[node name="AttackHUD" type="CanvasLayer"]
+layout/anchors_preset = 15
+anchor_top = 0.0
+anchor_bottom = 0.0
+anchor_left = 0.0
+anchor_right = 1.0
+margin_top = 20.0
+margin_bottom = 20.0
+margin_left = 20.0
+margin_right = 20.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+size_flags_stretch_ratio = 1.0
+custom_constants/separation = 10.0
+
+[node name="Row1" type="HBoxContainer" parent="VBoxContainer"]
+size_flags_stretch_ratio = 1.0
+custom_constants/separation = 10.0
+
+[node name="BtnCleave" type="Button" parent="Row1"]
+text = "Q - Cleave"
+size_flags_horizontal = 3
+custom_constants/minimum_size = Vector2(160, 50)
+
+[node name="BtnSlash" type="Button" parent="Row1"]
+text = "W - Slash"
+size_flags_horizontal = 3
+custom_constants/minimum_size = Vector2(160, 50)
+
+[node name="BtnDismantle" type="Button" parent="Row1"]
+text = "E - Dismantle"
+size_flags_horizontal = 3
+custom_constants/minimum_size = Vector2(160, 50)
+
+[node name="Row2" type="HBoxContainer" parent="VBoxContainer"]
+size_flags_stretch_ratio = 1.0
+custom_constants/separation = 10.0
+
+[node name="BtnHandToHand" type="Button" parent="Row2"]
+text = "R - Hand to Hand"
+size_flags_horizontal = 3
+custom_constants/minimum_size = Vector2(160, 50)
+
+[node name="BtnDomain" type="Button" parent="Row2"]
+text = "F - Domain Expansion"
+size_flags_horizontal = 3
+custom_constants/minimum_size = Vector2(160, 50)
+
+[node name="BtnFuga" type="Button" parent="Row2"]
+text = "V - Fuga"
+size_flags_horizontal = 3
+custom_constants/minimum_size = Vector2(160, 50)
+
+[node name="StatusLabel" type="Label" parent="VBoxContainer"]
+text = "Sukuna vs Mahagora - Story Mode"
+size_flags_horizontal = 3
+
+[node name="GameManager" type="GameManager" parent="."]
+script = ExtResource("1")

@@ -1,0 +1,20 @@
+// For format details, see https://aka.ms/devcontainer.json.
+{
+	"name": "sukuna vs mahagora",
+	"image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+
+	// Features to add to the dev container.
+	// "features": {},
+
+	// Forward ports from the container to the local machine.
+	// "forwardPorts": [],
+
+	// Commands to run after the container is created.
+	// "postCreateCommand": "",
+
+	// Configure tool-specific properties.
+	// "customizations": {},
+
+	// Set the remote user.
+	"remoteUser": "vscode"
+}

@@ -1,0 +1,11 @@
+Model Information:
+* title:	Sukuna Shibuya
+* source:	https://sketchfab.com/3d-models/sukuna-shibuya-dc1bba29ad134f6a8ffe5a7e1c2a92b8
+* author:	polyknight (https://sketchfab.com/polyknight)
+
+Model License:
+* license type:	CC-BY-NC-ND-4.0 (http://creativecommons.org/licenses/by-nc-nd/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions can not be distributed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Sukuna Shibuya" (https://sketchfab.com/3d-models/sukuna-shibuya-dc1bba29ad134f6a8ffe5a7e1c2a92b8) by polyknight (https://sketchfab.com/polyknight) licensed under CC-BY-NC-ND-4.0 (http://creativecommons.org/licenses/by-nc-nd/4.0/)

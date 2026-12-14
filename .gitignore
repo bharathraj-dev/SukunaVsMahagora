@@ -1,0 +1,15 @@
+# Godot generated cache
+.godot/
+
+# Generated application builds
+build/
+
+# Incomplete downloads
+*.crdownload
+
+# macOS metadata
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
